@@ -28,7 +28,7 @@ pip install -e . --upgrade
 
 echo.
 echo ===== Build exe =====
-pyinstaller yt_dlp/**main**.py --onefile -n yt-dlp
+pyinstaller yt_dlp/__main__.py --onefile -n yt-dlp --collect-data certifi
 
 echo.
 echo ===== Done =====
